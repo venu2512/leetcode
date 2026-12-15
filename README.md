@@ -7,6 +7,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/venu2512/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0268-missing-number](https://github.com/venu2512/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/venu2512/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [1472-design-browser-history](https://github.com/venu2512/leetcode/tree/main/1472-design-browser-history/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -48,6 +49,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1472-design-browser-history](https://github.com/venu2512/leetcode/tree/main/1472-design-browser-history/) | Medium |
 | [1603-design-parking-system](https://github.com/venu2512/leetcode/tree/main/1603-design-parking-system/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -57,4 +59,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1603-design-parking-system](https://github.com/venu2512/leetcode/tree/main/1603-design-parking-system/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/venu2512/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/venu2512/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/venu2512/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/venu2512/leetcode/tree/main/1472-design-browser-history/) | Medium |
 <!---LeetCode Topics End-->
